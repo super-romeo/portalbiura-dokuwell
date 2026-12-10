@@ -1,0 +1,24 @@
+{
+ "smok": "portalbiura",
+ "avtor": "«Гипотезы - прогон» (СМ-02, СМ-22)",
+ "data": "2026-11-26",
+ "pochemu": "CTR около 1 % на 224 показа за неделю (весть «Рекламы» 26.11); первое объявление не трогать — сравнение CTR",
+ "zagolovki": [
+  "Portal klienta biura",
+  "Portal dla biura rachunkowego",
+  "Dokumenty klientów bez maili",
+  "Klient wgrywa skany z telefonu",
+  "Terminy i statusy dla klienta",
+  "Mniej maili od klientów",
+  "Logo Twojego biura w portalu",
+  "Wiadomości przy firmie klienta"
+ ],
+ "opisaniya": [
+  "Klienci wgrywają dokumenty z telefonu, a biuro ma je przy firmie. Bez szukania w mailach.",
+  "Portal klienta dla biur rachunkowych: dokumenty, terminy i wiadomości w jednym miejscu.",
+  "Klient widzi, czego brakuje i do kiedy. Biuro przestaje przypominać mailem i telefonem.",
+  "Sprawdź, co dostaje Twoje biuro i Twoi klienci. Wczesny dostęp."
+ ],
+ "final_url": "https://portalbiura.dokuwell.com/",
+ "pravila": "без цен, без контактов, без названий госсистем (KSeF и др.) в тексте объявления"
+}
